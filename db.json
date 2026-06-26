@@ -1,0 +1,733 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Heet Jain",
+      "email": "heet@gmail.com",
+      "password": "123456",
+      "role": "patient"
+    },
+    {
+      "id": "3",
+      "name": "Rahul Sharma",
+      "email": "rahul@gmail.com",
+      "password": "123456",
+      "role": "patient"
+    },
+    {
+      "id": "4",
+      "name": "Priya Patel",
+      "email": "priya@gmail.com",
+      "password": "123456",
+      "role": "patient"
+    },
+    {
+      "id": "5",
+      "name": "Aman Verma",
+      "email": "aman@gmail.com",
+      "password": "123456",
+      "role": "patient"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Rahul Mehta",
+      "specialty": "Cardiologist",
+      "experience": 12,
+      "fees": 800,
+      "rating": 4.8,
+      "image": "/images/doctors/doc1.jpg",
+      "about": "Experienced heart specialist with expertise in cardiac treatments."
+    },
+    {
+      "id": "2",
+      "name": "Dr. Ananya Iyer",
+      "specialty": "Dermatologist",
+      "experience": 9,
+      "fees": 600,
+      "rating": 4.7,
+      "image": "/images/doctors/doc2.jpg",
+      "about": "Expert in skin care and cosmetic dermatology."
+    },
+    {
+      "id": "3",
+      "name": "Dr. Kunal Shah",
+      "specialty": "Neurologist",
+      "experience": 15,
+      "fees": 1000,
+      "rating": 4.9,
+      "image": "/images/doctors/doc3.jpg",
+      "about": "Specialist in neurological disorders and treatments."
+    },
+    {
+      "id": "4",
+      "name": "Dr. Priya Nair",
+      "specialty": "Orthopedic",
+      "experience": 10,
+      "fees": 750,
+      "rating": 4.6,
+      "image": "/images/doctors/doc4.jpg",
+      "about": "Expert orthopedic surgeon for bone and joint treatments."
+    },
+    {
+      "id": "5",
+      "name": " Dr. Sneha Joshi",
+      "specialty": "Pediatrician",
+      "experience": 8,
+      "fees": 500,
+      "rating": 4.8,
+      "image": "/images/doctors/doc5.jpg",
+      "about": "Child specialist with excellent patient care."
+    },
+    {
+      "id": "6",
+      "name": "Dr. Rohan Kapoor",
+      "specialty": "Gynecologist",
+      "experience": 11,
+      "fees": 850,
+      "rating": 4.7,
+      "image": "/images/doctors/doc6.jpg",
+      "about": "Experienced women's healthcare specialist."
+    },
+    {
+      "id": "7",
+      "name": "Dr. Kavita Rao ",
+      "specialty": "ENT",
+      "experience": 7,
+      "fees": 550,
+      "rating": 4.5,
+      "image": "/images/doctors/doc7.jpg",
+      "about": "ENT specialist for ear, nose and throat problems."
+    },
+    {
+      "id": "8",
+      "name": "Dr. Arjun Patel",
+      "specialty": "Ophthalmologist",
+      "experience": 13,
+      "fees": 900,
+      "rating": 4.9,
+      "image": "/images/doctors/doc8.jpg",
+      "about": "Eye specialist with expertise in advanced treatments."
+    },
+    {
+      "id": "9",
+      "name": "Dr. Vikram Singh",
+      "specialty": "Psychiatrist",
+      "experience": 14,
+      "fees": 950,
+      "rating": 4.8,
+      "image": "/images/doctors/doc9.jpg",
+      "about": "Mental health expert focused on patient wellbeing."
+    },
+    {
+      "id": "10",
+      "name": "Dr. Meeraj Kulkarni",
+      "specialty": "General Physician",
+      "experience": 6,
+      "fees": 400,
+      "rating": 4.5,
+      "image": "/images/doctors/doc10.jpg",
+      "about": "General healthcare specialist for all age groups."
+    },
+    {
+      "id": "11",
+      "name": "Dr. Aditya Menon",
+      "specialty": "Urologist",
+      "experience": 16,
+      "fees": 1100,
+      "rating": 4.9,
+      "image": "/images/doctors/doc11.jpg",
+      "about": "Expert urologist with years of surgical experience."
+    },
+    {
+      "id": "12",
+      "name": "Dr. Pooja Desai",
+      "specialty": "Dentist",
+      "experience": 5,
+      "fees": 450,
+      "rating": 4.6,
+      "image": "/images/doctors/doc12.jpg",
+      "about": "Professional dental care and cosmetic dentistry expert."
+    }
+  ],
+  "slots": [
+    {
+      "id": "1",
+      "doctorId": 1,
+      "time": "10:00 AM",
+      "available": false
+    },
+    {
+      "id": "2",
+      "doctorId": 1,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "3",
+      "doctorId": 1,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "4",
+      "doctorId": 1,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "5",
+      "doctorId": 1,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "6",
+      "doctorId": 1,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "7",
+      "doctorId": 1,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "8",
+      "doctorId": 2,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "9",
+      "doctorId": 2,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "10",
+      "doctorId": 2,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "11",
+      "doctorId": 2,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "12",
+      "doctorId": 2,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "13",
+      "doctorId": 2,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "14",
+      "doctorId": 2,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "15",
+      "doctorId": 3,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "16",
+      "doctorId": 3,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "17",
+      "doctorId": 3,
+      "time": "12:00 PM",
+      "available": false
+    },
+    {
+      "id": "18",
+      "doctorId": 3,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "19",
+      "doctorId": 3,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "20",
+      "doctorId": 3,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "21",
+      "doctorId": 3,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "22",
+      "doctorId": 4,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "23",
+      "doctorId": 4,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "24",
+      "doctorId": 4,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "25",
+      "doctorId": 4,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "26",
+      "doctorId": 4,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "27",
+      "doctorId": 4,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "28",
+      "doctorId": 4,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "29",
+      "doctorId": 5,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "30",
+      "doctorId": 5,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "31",
+      "doctorId": 5,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "32",
+      "doctorId": 5,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "33",
+      "doctorId": 5,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "34",
+      "doctorId": 5,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "35",
+      "doctorId": 5,
+      "time": "5:00 PM",
+      "available": false
+    },
+    {
+      "id": "36",
+      "doctorId": 6,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "37",
+      "doctorId": 6,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "38",
+      "doctorId": 6,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "39",
+      "doctorId": 6,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "40",
+      "doctorId": 6,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "41",
+      "doctorId": 6,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "42",
+      "doctorId": 6,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "43",
+      "doctorId": 7,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "44",
+      "doctorId": 7,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "45",
+      "doctorId": 7,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "46",
+      "doctorId": 7,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "47",
+      "doctorId": 7,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "48",
+      "doctorId": 7,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "49",
+      "doctorId": 7,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "50",
+      "doctorId": 8,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "51",
+      "doctorId": 8,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "52",
+      "doctorId": 8,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "53",
+      "doctorId": 8,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "54",
+      "doctorId": 8,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "55",
+      "doctorId": 8,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "56",
+      "doctorId": 8,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "57",
+      "doctorId": 9,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "58",
+      "doctorId": 9,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "59",
+      "doctorId": 9,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "60",
+      "doctorId": 9,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "61",
+      "doctorId": 9,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "62",
+      "doctorId": 9,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "63",
+      "doctorId": 9,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "64",
+      "doctorId": 10,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "65",
+      "doctorId": 10,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "66",
+      "doctorId": 10,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "67",
+      "doctorId": 10,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "68",
+      "doctorId": 10,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "69",
+      "doctorId": 10,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "70",
+      "doctorId": 10,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "71",
+      "doctorId": 11,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "72",
+      "doctorId": 11,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "73",
+      "doctorId": 11,
+      "time": "12:00 PM",
+      "available": false
+    },
+    {
+      "id": "74",
+      "doctorId": 11,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "75",
+      "doctorId": 11,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "76",
+      "doctorId": 11,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "77",
+      "doctorId": 11,
+      "time": "5:00 PM",
+      "available": true
+    },
+    {
+      "id": "78",
+      "doctorId": 12,
+      "time": "10:00 AM",
+      "available": true
+    },
+    {
+      "id": "79",
+      "doctorId": 12,
+      "time": "11:00 AM",
+      "available": true
+    },
+    {
+      "id": "80",
+      "doctorId": 12,
+      "time": "12:00 PM",
+      "available": true
+    },
+    {
+      "id": "81",
+      "doctorId": 12,
+      "time": "2:00 PM",
+      "available": true
+    },
+    {
+      "id": "82",
+      "doctorId": 12,
+      "time": "3:00 PM",
+      "available": true
+    },
+    {
+      "id": "83",
+      "doctorId": 12,
+      "time": "4:00 PM",
+      "available": true
+    },
+    {
+      "id": "84",
+      "doctorId": 12,
+      "time": "5:00 PM",
+      "available": true
+    }
+  ],
+  "appointments": [
+    {
+      "patientId": "2",
+      "doctorId": 1,
+      "slotId": 1,
+      "reason": "Heart Pain",
+      "status": "booked",
+      "createdAt": "2026-05-14T12:39:12.791Z",
+      "id": "9hqa_VQf9Jc"
+    },
+    {
+      "patientId": "2",
+      "doctorId": 5,
+      "slotId": 31,
+      "reason": "diet Plan",
+      "status": "cancelled",
+      "createdAt": "2026-05-14T12:41:21.526Z",
+      "id": "oUtnVtWlLss"
+    },
+    {
+      "patientId": "2",
+      "doctorId": 6,
+      "slotId": 37,
+      "reason": "test-1",
+      "status": "cancelled",
+      "createdAt": "2026-05-14T12:58:39.430Z",
+      "id": "dZuNRE0qe_I"
+    },
+    {
+      "patientId": "2",
+      "doctorId": 11,
+      "slotId": 73,
+      "reason": "test-2",
+      "status": "booked",
+      "createdAt": "2026-05-14T12:59:04.158Z",
+      "id": "ANzMQmBbRBU"
+    },
+    {
+      "patientId": "2",
+      "doctorId": 3,
+      "slotId": 17,
+      "reason": "test-3",
+      "status": "booked",
+      "createdAt": "2026-05-14T12:59:14.807Z",
+      "id": "vsCd8oWIIyk"
+    },
+    {
+      "patientId": "3",
+      "doctorId": 5,
+      "slotId": 35,
+      "reason": "test-4",
+      "status": "booked",
+      "createdAt": "2026-05-14T13:00:35.167Z",
+      "id": "b7DK1RqK-iY"
+    },
+    {
+      "patientId": "3",
+      "doctorId": 3,
+      "slotId": 19,
+      "reason": "test-5",
+      "status": "cancelled",
+      "createdAt": "2026-05-14T13:00:44.895Z",
+      "id": "fulGXw-9lqs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
